@@ -1,0 +1,19 @@
+seed: 42
+
+dataset:
+  root: '/path/to/your/dataset'  # Replace with your dataset path
+  train_set: 'protocols/train.txt'
+  val_set: 'protocols/dev.txt'
+  test_set: 'protocols/test.txt'
+
+lr: 0.00002
+num_epochs: 30
+use_occ: True
+topk: 2
+K: 16
+
+loss:
+  con: 0.4
+  sup: 1
+
+ckpt_path: 'checkpoints/model.pth'  # Replace with your checkpoint path
